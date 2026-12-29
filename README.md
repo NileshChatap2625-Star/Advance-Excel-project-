@@ -1,3 +1,5 @@
+<img width="577" height="481" alt="Screenshot 2026-12-17 183311" src="https://github.com/user-attachments/assets/51ae0778-d276-438d-830f-5146ebf48c85" />
+
 # 📊 Student Performance Analytics Dashboard
 
 An interactive **Excel dashboard** designed to analyze student performance and present key academic metrics in one place. The dashboard brings together student counts, pass performance, department-wise results, grade distribution, gender-wise counts, and state-wise student data.
